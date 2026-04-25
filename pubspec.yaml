@@ -1,0 +1,46 @@
+name: plant_disease_app
+description: "KisanAI - Plant Health Analytics Platform"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.0.4
+  tflite_flutter: ^0.12.0
+  image: ^4.1.3
+  shared_preferences: ^2.2.2
+  fl_chart: ^0.68.0
+  intl: ^0.19.0
+  geolocator: ^11.0.0
+  http: ^1.2.0
+  flutter_tts: ^3.8.5
+  share_plus: ^10.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/icon.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#2E7D32"
+  adaptive_icon_foreground: "assets/icon/icon_foreground.png"
+  web:
+    generate: false
+  windows:
+    generate: false
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/model/
+    - assets/icon/
